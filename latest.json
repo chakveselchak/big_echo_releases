@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "version": "4.1.5",
-  "tag": "v4.1.5",
-  "sourceCommit": "3f6ef3c49e990b569625fb8bb3216a9bb85532d1",
-  "publishedAt": "2026-11-30T11:55:04Z",
-  "releaseUrl": "https://github.com/chakveselchak/big_echo_releases/releases/tag/v4.1.5",
+  "version": "4.1.6",
+  "tag": "v4.1.6",
+  "sourceCommit": "23e393497ff964a40add80ddbb2fe322159b8562",
+  "publishedAt": "2026-11-30T13:47:33Z",
+  "releaseUrl": "https://github.com/chakveselchak/big_echo_releases/releases/tag/v4.1.6",
   "artifacts": [
     {
       "platform": "macos",
       "arch": "arm64",
       "format": "dmg",
-      "name": "BigEcho-4.1.5-macos-arm64.dmg",
-      "url": "https://github.com/chakveselchak/big_echo_releases/releases/download/v4.1.5/BigEcho-4.1.5-macos-arm64.dmg",
-      "sha256": "4c7ef05a19cadd33fd498ff3be32cf91df99c41dbc363d0edd940b560a23a320"
+      "name": "BigEcho-4.1.6-macos-arm64.dmg",
+      "url": "https://github.com/chakveselchak/big_echo_releases/releases/download/v4.1.6/BigEcho-4.1.6-macos-arm64.dmg",
+      "sha256": "4fd3ade14061e371863d7c986a923a1af0f545622aed1a46a4780cd20c3fb3e7"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "format": "exe",
-      "name": "BigEcho-4.1.5-windows-x64.exe",
-      "url": "https://github.com/chakveselchak/big_echo_releases/releases/download/v4.1.5/BigEcho-4.1.5-windows-x64.exe",
-      "sha256": "e93883e573c203387efead75726ef15286dc0e2343b4ab1a95bc8324503ca794"
+      "name": "BigEcho-4.1.6-windows-x64.exe",
+      "url": "https://github.com/chakveselchak/big_echo_releases/releases/download/v4.1.6/BigEcho-4.1.6-windows-x64.exe",
+      "sha256": "85b9114d6c86d839515e273887ac0e708687b868c601573c5ec0bc0c9a466f6a"
     }
   ]
 }
